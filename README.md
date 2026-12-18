@@ -1,4 +1,4 @@
-# github-oidc-keyless-deploy
+# Cloud-Native-CICD-Keyless-Federation
 
 Deployments from GitHub Actions to AWS with **no stored AWS credentials**. The workflow exchanges the run's OIDC token for short-lived STS credentials, and the role's trust policy only accepts tokens from this repository (and, for apply, only from `main`).
 
@@ -61,4 +61,4 @@ In the workflow log, the *Configure AWS credentials* step prints the assumed rol
 
 - Switch the apply role's `sub` to `repo:ORG/REPO:environment:production` and use a protected GitHub Environment with required reviewers.
 - Pin the workflow with the `job_workflow_ref` claim so only `.github/workflows/terraform.yml@refs/heads/main` can assume the role.
-- Add a permissions boundary to the apply role (see `iam-rbac-least-privilege`).
+- Add a permissions boundary to the apply role (see `Enterprise-RBAC-Least-Privilege-Architecture`).
