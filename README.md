@@ -1,5 +1,7 @@
 # Cloud-Native-CICD-Keyless-Federation
 
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+
 Deployments from GitHub Actions to AWS with **no stored AWS credentials**. The workflow exchanges the run's OIDC token for short-lived STS credentials, and the role's trust policy only accepts tokens from this repository (and, for apply, only from `main`).
 
 ![Architecture](docs/architecture.svg)
